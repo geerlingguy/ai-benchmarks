@@ -199,7 +199,7 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Radxa Dragon Q8B](https://github.com/geerlingguy/ai-benchmarks/issues/54) | CPU | 12.30 Tokens/s | 24.3W |
 | [Minisforum MS-R1](https://github.com/geerlingguy/ai-benchmarks/issues/32) | CPU | 12.12 Tokens/s | 35W |
 | [GMKtec G3 Plus (Intel N150) - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/12) | CPU | 9.06 Tokens/s | 26.4W |
-| [Pi 5 (AMD RX 460 4GB)](https://github.com/geerlingguy/ai-benchmarks/issues/56) | GPU | 7.39 Tokens/s | N/A |
+| [Pi 5 running macOS (AMD RX 460 4GB)](https://github.com/geerlingguy/ai-benchmarks/issues/56) | GPU | 7.39 Tokens/s | N/A |
 | [Pi 500+ - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/24) | CPU | 5.55 Tokens/s | 13W |
 | [Pi 5 - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/70) | CPU | 4.88 Tokens/s | 11.9W |
 | [Pi 5 - 8GB](https://github.com/geerlingguy/ai-benchmarks/issues/1) | CPU | 4.61 Tokens/s | 13.9W |
