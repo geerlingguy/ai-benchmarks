@@ -181,11 +181,12 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Framework Mainboard (128GB)](https://github.com/geerlingguy/ai-benchmarks/issues/21#issuecomment-3164568218) | GPU | 88.14 Tokens/s | 133W |
 | [Pi CM5 - 16GB (AMD AI Pro R9700<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/35) | GPU | 77.54 Tokens/s | 281W |
 | [Minisforum MS-R1](https://github.com/geerlingguy/ai-benchmarks/issues/32) (Nvidia RTX A2000) | GPU | 71.36 Tokens/s | 94.3W |
+| [System76 Thelio Astra on macOS (AMD RX 580)](https://github.com/geerlingguy/ai-benchmarks/issues/58) | GPU | 62.40 Tokens/s | 302W |
 | M1 Max Mac Studio (10 core - 64GB) | GPU | 59.38 Tokens/s | N/A |
 | [Pi 5 - 8GB (AMD Pro W7700<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/9) | GPU | 56.14 Tokens/s | 145W |
+| [Pi 5 running macOS (AMD RX 580 8GB)](https://github.com/geerlingguy/ai-benchmarks/issues/58) | GPU | 54.45 Tokens/s | 147W |
 | [Pi 5 - 8GB (AMD RX 6700 XT<sup>1</sup>) 12GB](https://github.com/geerlingguy/ai-benchmarks/issues/1) | GPU | 49.01 Tokens/s | 94W |
 | [Pi 5 - 8GB (AMD RX 7600<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/1) | GPU | 48.47 Tokens/s | 156W |
-| [Pi 5 running macOS (AMD RX 580 8GB)](https://github.com/geerlingguy/ai-benchmarks/issues/58) | GPU | 47.76 Tokens/s | 137.4W |
 | [Pi 500+ - 16GB (Intel Arc B580<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/26) | GPU | 47.38 Tokens/s | 146W |
 | [M4 Mac mini (10 core - 32GB)](https://github.com/geerlingguy/ai-benchmarks/issues/2) | GPU | 41.31 Tokens/s | 30.1W |
 | [Pi 5 - 8GB (AMD RX 6500 XT<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/1) | GPU | 39.82 Tokens/s | 88W |
