@@ -103,7 +103,7 @@ for run in $(seq 1 "$benchmark"); do
     result=$(echo "$output" | grep "^eval rate:")
     # With this we could clean up the non-Markdown results a bit more, but leaving it as is for compatibility.
     eval_rate=$(echo "$result" | awk '{print $3}')
-    total_eval_rate=$(echo "$total_eval_rate + $eval_rate" | bc -l)
+    total_eval_rate=$(LC_ALL=C awk -v total="$total_eval_rate" -v rate="$eval_rate" 'BEGIN { printf "%.6f\n", total + rate }')
     if [ "$markdown" = true ]; then
         echo "| $run | $eval_rate tokens/s |"
     else
@@ -111,7 +111,7 @@ for run in $(seq 1 "$benchmark"); do
     fi
 done
 
-average_eval_rate=$(echo "scale=2; $total_eval_rate / $benchmark" | bc)
+average_eval_rate=$(LC_ALL=C awk -v total="$total_eval_rate" -v count="$benchmark" 'BEGIN { printf "%.2f\n", total / count }')
 if [ "$markdown" = true ]; then
     echo "|**Average Eval Rate**| $average_eval_rate tokens/second |"
 else
