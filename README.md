@@ -93,6 +93,7 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | System | CPU/GPU | Eval Rate | Power (Peak) |
 | :--- | :--- | :--- | :--- |
 | [Intel 265K Custom PC (Nvidia RTX 4090)](https://github.com/geerlingguy/ai-benchmarks/issues/43) | GPU | 92.49 Tokens/s | 464.2W |
+| [Mac Studio (M5 Ultra 256GB)](https://github.com/geerlingguy/ai-benchmarks/issues/69) | GPU | 90.25 Tokens/s | 257W<sup>2</sup> |
 | [Pi CM5 - 16GB (Nvidia RTX 4090<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/43) | GPU | 83.31 Tokens/s | 397.5W |
 | [Intel 265K Custom PC (Nvidia RTX 3080 Ti)](https://github.com/geerlingguy/ai-benchmarks/issues/39) | GPU | 70.74 Tokens/s | 495W |
 | [Pi CM5 - 16GB (Nvidia RTX 3080 Ti<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/39) | GPU | 67.74 Tokens/s | 476W |
@@ -119,6 +120,8 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [GMKtek G3 Plus (Intel N150) - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/12) | CPU | 2.13 Tokens/s | 30.3W |
 | [Pi 5 - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/7) | CPU | 1.20 Tokens/s | 13.0W |
 
+<sup>2</sup> Estimated, not measured at the wall: the peak from the Mac's own power sensor, plus 8% for losses in the power supply.
+
 ### DeepSeek R1 671b
 
 | System | CPU/GPU | Eval Rate | Power (Peak) |
@@ -131,6 +134,7 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | System | CPU/GPU | Eval Rate | Power (Peak) |
 | :--- | :--- | :--- | :--- |
 | [Intel 265K Custom PC (Nvidia RTX 4090)](https://github.com/geerlingguy/ai-benchmarks/issues/43) | GPU | 279.65 Tokens/s | 509.1W |
+| [Mac Studio (M5 Ultra 256GB)](https://github.com/geerlingguy/ai-benchmarks/issues/69) | GPU | 214.43 Tokens/s | 278W<sup>2</sup> |
 | [Pi CM5 - 16GB (Nvidia RTX 4090<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/43) | GPU | 189.09 Tokens/s | 322.1W |
 | [Intel 265K Custom PC (AMD Radeon AI Pro R9700)](https://github.com/geerlingguy/ai-benchmarks/issues/35) | GPU | 163.26 Tokens/s | 332.9W |
 | [Intel 265K Custom PC (Nvidia RTX 4070 Ti)](https://github.com/geerlingguy/ai-benchmarks/issues/45) | GPU | 163.14 Tokens/s | 298.7W |
@@ -146,11 +150,14 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Pi CM5 - 16GB (AMD Radeon AI Pro R9700<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/35) | GPU | 19.59 Tokens/s | 318.4W |
 | [MetaComputing AI PC Framework 13 Mainboard](https://github.com/geerlingguy/ai-benchmarks/issues/51) | CPU | 8.52 Tokens/s | 27W |
 
+<sup>2</sup> Estimated, not measured at the wall: the peak from the Mac's own power sensor, plus 8% for losses in the power supply.
+
 ### Llama 3.2:3b
 
 | System | CPU/GPU | Eval Rate | Power (Peak) |
 | :--- | :--- | :--- | :--- |
 | [Intel 265K Custom PC (Nvidia RTX 4090)](https://github.com/geerlingguy/ai-benchmarks/issues/43) | GPU | 334.67 Tokens/s | 261.9W |
+| [Mac Studio (M5 Ultra 256GB)](https://github.com/geerlingguy/ai-benchmarks/issues/69) | GPU | 282.01 Tokens/s | 224W<sup>2</sup> |
 | [Intel 13900K (Nvidia 5090)](https://github.com/geerlingguy/ai-benchmarks/pull/18) | GPU | 271.40 Tokens/s | N/A |
 | [Intel 265K Custom PC (Nvidia RTX 3080 Ti)](https://github.com/geerlingguy/ai-benchmarks/issues/39) | GPU | 263.24 Tokens/s | 495W |
 | [Ryzen 9 7900X (Nvidia 4090)](https://github.com/geerlingguy/ai-benchmarks/pull/11) | GPU | 237.05 Tokens/s | N/A |
@@ -211,10 +218,13 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [DC-ROMA Mainboard II (8-core RISC-V)](https://github.com/geerlingguy/ai-benchmarks/issues/28) | CPU | 0.31 Tokens/s | 30.6W |
 | [HiFive Premier P550 (4-core RISC-V)](https://github.com/geerlingguy/ai-benchmarks/issues/17) | CPU | 0.24 Tokens/s | 13.5W |
 
+<sup>2</sup> Estimated, not measured at the wall: the peak from the Mac's own power sensor, plus 8% for losses in the power supply.
+
 ### Llama 3.1:70b
 
 | System | CPU/GPU | Eval Rate | Power (Peak) |
 | :--- | :--- | :--- | :--- |
+| [Mac Studio (M5 Ultra 256GB)](https://github.com/geerlingguy/ai-benchmarks/issues/69) | GPU | 23.65 Tokens/s | 311W<sup>2</sup> |
 | [Mac Studio (M3 Ultra 512GB)](https://github.com/geerlingguy/ai-benchmarks/issues/42) | GPU | 14.08 Tokens/s | 243W |
 | [M1 Ultra (64 GPU Core) 128GB](https://github.com/geerlingguy/ai-benchmarks/issues/48) | GPU | 9.84 Tokens/s | N/A |
 | M1 Max Mac Studio (10 core - 64GB) | GPU | 7.25 Tokens/s | N/A |
@@ -225,7 +235,8 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Raspberry Pi CM5 Cluster (10x 16GB)](https://github.com/geerlingguy/beowulf-ai-cluster/issues/6#issuecomment-3238338502) | CPU | 0.85 Tokens/s | 70W |
 | [Minisforum MS-R1](https://github.com/geerlingguy/ai-benchmarks/issues/32) | CPU | 0.77 Tokens/s | 38.2W |
 
-<sup>1</sup> These GPUs were tested using `llama.cpp` with Vulkan support.
+<sup>1</sup> These GPUs were tested using `llama.cpp` with Vulkan support.<br>
+<sup>2</sup> Estimated, not measured at the wall: the peak from the Mac's own power sensor, plus 8% for losses in the power supply.
 
 ### Llama 3.1:405b
 
