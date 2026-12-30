@@ -165,12 +165,15 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Intel 13900K (Nvidia 4090)](https://github.com/geerlingguy/ai-benchmarks/pull/11) | GPU | 216.48 Tokens/s | N/A |
 | [Pi CM5 - 16GB (Nvidia RTX 3080 Ti<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/39) | GPU | 208.50 Tokens/s | 394W |
 | [Ryzen 9 7950X (Nvidia 4080)](https://github.com/geerlingguy/ai-benchmarks/pull/11) | GPU | 204.45 Tokens/s | N/A |
+| [M4 Mac mini - 32GB (AMD RX 9070 XT)](https://github.com/geerlingguy/ai-benchmarks/issues/67) | GPU | 199.39 Tokens/s | N/A |
 | [Ryzen 9 7950X (Nvidia 4070 Ti Super)](https://github.com/geerlingguy/ai-benchmarks/pull/11) | GPU | 198.95 Tokens/s | N/A |
 | [Intel 265K Custom PC (Nvidia RTX 4070 Ti)](https://github.com/geerlingguy/ai-benchmarks/issues/45) | GPU | 196.15 Tokens/s | 266.9W |
 | [Intel 265K Custom PC (AMD Radeon AI Pro R9700)](https://github.com/geerlingguy/ai-benchmarks/issues/35) | GPU | 195.91 Tokens/s | 333.8W |
+| [System76 Thelio Astra on macOS (AMD RX 9070 XT)](https://github.com/geerlingguy/ai-benchmarks/issues/67) | GPU | 190.36 Tokens/s | N/A |
 | [Intel 265K Custom PC (Nvidia RTX 2080 Ti)](https://github.com/geerlingguy/ai-benchmarks/issues/46) | GPU | 180.38 Tokens/s | 257.8W |
 | [Pi CM5 - 16GB (Nvidia RTX 4070 Ti<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/45) | GPU | 166.06 Tokens/s | 228W |
 | [Ryzen 9 5950X (Nvidia 4070)](https://github.com/geerlingguy/ai-benchmarks/pull/11) | GPU | 160.72 Tokens/s | N/A |
+| [Pi 5 running macOS (AMD RX 9070 XT)](https://github.com/geerlingguy/ai-benchmarks/issues/67) | GPU | 159.19 Tokens/s | N/A |
 | [Pi CM5 - 16GB (Nvidia RTX 2080 Ti<sup>1</sup>)](https://github.com/geerlingguy/ai-benchmarks/issues/46) | GPU | 155.06 Tokens/s | 258.2W |
 | [Mac Studio (M3 Ultra 512GB)](https://github.com/geerlingguy/ai-benchmarks/issues/42) | GPU | 154.60 Tokens/s | 223W |
 | [Intel 265K Custom PC (Nvidia RTX A4000)](https://github.com/geerlingguy/ai-benchmarks/issues/36) | GPU | 149.44 Tokens/s | 269.2W |
@@ -211,7 +214,7 @@ All resorts are sorted by token generation rate (tg), listed here as 'Eval Rate'
 | [Minisforum MS-R1](https://github.com/geerlingguy/ai-benchmarks/issues/32) | CPU | 12.12 Tokens/s | 35W |
 | [GMKtec G3 Plus (Intel N150) - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/12) | CPU | 9.06 Tokens/s | 26.4W |
 | [Pi 500+ - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/24) | CPU | 5.55 Tokens/s | 13W |
-| [Pi 5 - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/70) | CPU | 4.88 Tokens/s | 11.9W |
+| [Pi 5 - 16GB](https://github.com/geerlingguy/ai-benchmarks/issues/7) | CPU | 4.88 Tokens/s | 11.9W |
 | [Pi 5 - 8GB](https://github.com/geerlingguy/ai-benchmarks/issues/1) | CPU | 4.61 Tokens/s | 13.9W |
 | [Pi 400 - 4GB](https://github.com/geerlingguy/ai-benchmarks/commit/96bab78f2a8e6c996c6810c5e2119274e3eb401a) | CPU | 1.60 Tokens/s | 6W |
 | [Dell Optiplex 780 (C2Q Q8400)](https://github.com/geerlingguy/ai-benchmarks/issues/31) | CPU | 1.09 Tokens/s | 146W |
